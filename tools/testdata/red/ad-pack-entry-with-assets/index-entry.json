@@ -2,6 +2,7 @@
   "slug": "ad-pack-entry-with-assets",
   "kind": "ad-pack",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/ad-packs/ad-pack-entry-with-assets/ad-pack-entry-with-assets.ad-pack.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

@@ -2,6 +2,7 @@
   "slug": "theme-entry-with-assets",
   "kind": "theme",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/themes/theme-entry-with-assets/theme-entry-with-assets.theme.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

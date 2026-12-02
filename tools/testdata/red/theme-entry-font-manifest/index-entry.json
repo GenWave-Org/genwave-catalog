@@ -2,6 +2,7 @@
   "slug": "theme-entry-font-manifest",
   "kind": "theme",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/themes/theme-entry-font-manifest/theme-entry-font-manifest.font.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

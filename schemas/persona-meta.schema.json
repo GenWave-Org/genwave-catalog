@@ -36,6 +36,12 @@
       "description": "ISO 8601 date (YYYY-MM-DD) this entry was added to the catalog. `format: date` alone is annotation-only in draft-07 by default (most validators don't enforce it without an assert-format flag), so `pattern` carries the shape enforcement — but pattern alone only checks digit counts, not calendar validity (e.g. '9999-99-99' matches it); tools/validate.py separately parses this value with datetime.date.fromisoformat to reject a shape-valid but non-existent date.",
       "$comment": "Calendar validity (a real date, e.g. not Feb 30) is enforced by tools/validate.py. Plausibility (a believable date, e.g. not 9999-12-31) is deliberately NOT enforced here or there — that's PR-review judgment, not a schema/tooling rule. No upper bound is added on purpose: it would have to be tied to wall-clock 'today', and this catalog's whole validation gate is deliberately clock-free (see tools/build_index.py's generatedAt, which is tree-derived, never wall-clock)."
     },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(?![\\s\\S])",
+      "description": "Optional ISO 8601 date (YYYY-MM-DD) this entry was last meaningfully changed. Stations show an \"Updated\" badge for a week after it. Must be a real date, on or after `added` (tools/validate.py)."
+    },
     "bestFor": {
       "type": "array",
       "items": { "type": "string" },

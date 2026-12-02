@@ -2,6 +2,7 @@
   "slug": "icon-entry-with-assets",
   "kind": "icon",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/icons/icon-entry-with-assets/icon-entry-with-assets.icon.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

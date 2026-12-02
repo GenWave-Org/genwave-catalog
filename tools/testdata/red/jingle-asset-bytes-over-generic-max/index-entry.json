@@ -2,6 +2,7 @@
   "slug": "jingle-asset-bytes-over-generic-max",
   "kind": "jingle-pack",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/jingle-packs/jingle-asset-bytes-over-generic-max/jingle-asset-bytes-over-generic-max.jingle-pack.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

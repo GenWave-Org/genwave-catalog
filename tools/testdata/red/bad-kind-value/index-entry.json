@@ -2,6 +2,7 @@
   "slug": "bad-kind-value",
   "kind": "villain",
   "audience": "everyone",
+  "added": "2026-06-01",
   "card": {
     "path": "entries/personas/bad-kind-value/bad-kind-value.persona.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

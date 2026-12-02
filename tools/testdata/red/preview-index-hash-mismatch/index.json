@@ -5,6 +5,7 @@
       "slug": "preview-index-hash-mismatch",
       "kind": "voice-pack",
       "audience": "everyone",
+      "added": "2026-06-01",
       "manifest": {
         "path": "entries/voice-packs/preview-index-hash-mismatch/preview-index-hash-mismatch.voice-pack.json",
         "sha256": "2a722f8c81164312659f62b5ffa6b442b145d1cfdafadb198d4424e24643d10c"

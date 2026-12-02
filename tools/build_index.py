@@ -5,7 +5,7 @@ to the show kind by F118.1 / T253, widened to the avatar and icon kinds
 (plus a persona's own optional avatar sidecar) by F128.1/F128.2/F130.6 / T309).
 
     { "generatedAt": <ISO date>, "entries": [
-        { "slug", "audience", "bestFor" (when present),
+        { "slug", "audience", "added", "updated" (when present), "bestFor" (when present),
           "card": {"path", "sha256"}, "meta": {"path", "sha256"},
           "assets" (when present, SPEC F128.2 — a SINGLE-element array
           carrying the persona's own optional <slug>.avatar.png sidecar
@@ -265,8 +265,13 @@ def discover_entries(root: Path) -> tuple[list[dict], list[str]]:
         record = {
             "slug": slug,
             "audience": meta["audience"],
+            "added": added,
             "meta": {"path": rel(root, meta_path), "sha256": sha256_of(meta_path)},
         }
+        if "updated" in meta:
+            # Shelf "Updated" badge (app gh-#539). validate.py checks it's a
+            # real date on or after `added`; not folded into generatedAt.
+            record["updated"] = meta["updated"]
         manifest_ref = {"path": rel(root, manifest_path), "sha256": sha256_of(manifest_path)}
         if kind == "persona":
             # No `kind` key on a persona entry — the app already defaults a

@@ -2,6 +2,7 @@
   "slug": "show-entry-with-assets",
   "kind": "show",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/shows/show-entry-with-assets/show-entry-with-assets.show.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

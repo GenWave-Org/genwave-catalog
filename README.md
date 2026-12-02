@@ -181,6 +181,7 @@ field fails CI rather than silently passing through.
 | `samplePatter` | ✅ | array of illustrative on-air lines, **2 minimum** |
 | `audience` | ✅ | `"everyone"` \| `"mature"` — no other values |
 | `added` | ✅ | ISO date (`YYYY-MM-DD`) |
+| `updated` | optional | ISO date of the last real change; on or after `added`. Stations badge an entry **New** for 7 days after `added` and **Updated** for 7 days after `updated` |
 | `bestFor` | optional | genre-affinity hints, e.g. `"late-night"`, `"ambient"` |
 | `tags` | optional | free-form tags |
 

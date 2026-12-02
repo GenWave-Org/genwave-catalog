@@ -2,6 +2,7 @@
   "slug": "bad-kind-font-no-assets",
   "kind": "font",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/fonts/bad-kind-font-no-assets/bad-kind-font-no-assets.font.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

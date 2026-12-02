@@ -29,6 +29,12 @@
       "pattern": "^\\d{4}-\\d{2}-\\d{2}(?![\\s\\S])",
       "description": "ISO 8601 date (YYYY-MM-DD) this entry was added to the catalog. `format: date` alone is annotation-only in draft-07 by default, so `pattern` carries the shape enforcement — but pattern alone only checks digit counts, not calendar validity; tools/validate.py separately parses this value with datetime.date.fromisoformat to reject a shape-valid but non-existent date."
     },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(?![\\s\\S])",
+      "description": "Optional ISO 8601 date (YYYY-MM-DD) this entry was last meaningfully changed. Stations show an \"Updated\" badge for a week after it. Must be a real date, on or after `added` (tools/validate.py)."
+    },
     "bestFor": {
       "type": "array",
       "items": { "type": "string" },

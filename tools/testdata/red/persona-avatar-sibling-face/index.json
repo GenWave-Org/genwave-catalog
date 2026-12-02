@@ -9,6 +9,7 @@
         }
       ],
       "audience": "everyone",
+      "added": "2026-06-01",
       "card": {
         "path": "entries/personas/persona-avatar-sibling-face/persona-avatar-sibling-face.persona.json",
         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

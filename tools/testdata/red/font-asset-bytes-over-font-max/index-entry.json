@@ -2,6 +2,7 @@
   "slug": "font-asset-bytes-over-font-max",
   "kind": "font",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/fonts/font-asset-bytes-over-font-max/font-asset-bytes-over-font-max.font.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

@@ -2,6 +2,7 @@
   "slug": "avatar-entry-with-preview",
   "kind": "avatar",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/avatars/avatar-entry-with-preview/avatar-entry-with-preview.avatar.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

@@ -2,6 +2,7 @@
   "slug": "valid-font-index-entry",
   "kind": "font",
   "audience": "everyone",
+  "added": "2026-06-01",
   "bestFor": [
     "display",
     "headings"
