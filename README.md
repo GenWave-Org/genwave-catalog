@@ -208,7 +208,7 @@ ad-pack-meta shape (no licence — a pack ships opaque synthetic weights, not at
 audio). A jingle pack's `<slug>.meta.json` is the ad-pack-meta shape plus an optional `tags[]`
 (1–8 short lowercase tokens for the shelf card); no licence field here either — a jingle pack's
 licence lives per-asset, inside the manifest, not the meta sidecar. All nine kinds
-share `author`/`description`/`audience`/`added`, and all nine schemas are
+share `author`/`description`/`audience`/`added` (plus the optional `updated`), and all nine schemas are
 `additionalProperties: false`.
 
 ### The avatar manifest (`<slug>.avatar.json`) and a persona's own sidecar face
