@@ -71,6 +71,19 @@ jobs:
           cat /tmp/changed-paths.txt
           bash .github/diff_scope_guard.sh /tmp/changed-paths.txt
 
+      - name: Require a fresh updated date on a changed entry
+        # app gh-#539: the station badges an entry "Updated" for a week after
+        # its meta.json `updated` date. A PR that edits an entry already on
+        # the base branch must move that date forward. Catalog-wide PRs skip
+        # it, same as the scope guard above.
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'scope:catalog-wide') }}
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          set -euo pipefail
+          base="$(git merge-base "origin/${BASE_REF}" HEAD)"
+          python3 tools/updated_guard.py --base "$base" /tmp/changed-paths.txt
+
   selftest:
     name: Run tools/run_selftest.sh
     runs-on: ubuntu-latest

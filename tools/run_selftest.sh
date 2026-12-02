@@ -3031,6 +3031,58 @@ echo "== schemas/index.schema.json: a persona entry MAY carry assets[] (SPEC F12
 check_kind_entry_green valid-persona-with-avatar-index-entry "tools/testdata/green/valid-persona-with-avatar-index-entry"
 check_kind_entry_red persona-entry-two-avatar-assets "is too long"
 
+echo "== updated_guard.py: an edited existing entry must move 'updated' forward (app gh-#539) =="
+
+# A throwaway git repo: base commit holds one entry; each case edits it on top
+# and runs the guard against the base. Never touches this repo's own history.
+UG_REPO=$(mktemp -d)
+UG_TOOL="$REPO_ROOT/tools/updated_guard.py"
+(
+    cd "$UG_REPO"
+    git init -q && git config user.email selftest@example.invalid && git config user.name selftest
+    mkdir -p entries/personas/old-dj
+    printf '{"added": "2026-06-01"}\n' > entries/personas/old-dj/old-dj.meta.json
+    printf '{}\n' > entries/personas/old-dj/old-dj.persona.json
+    git add -A && git commit -qm base
+) >/dev/null
+UG_BASE=$(git -C "$UG_REPO" rev-parse HEAD)
+UG_META="$UG_REPO/entries/personas/old-dj/old-dj.meta.json"
+
+check_updated_guard() {
+    local name="$1" meta="$2" want_status="$3" expect="$4" output status
+    printf '%s\n' "$meta" > "$UG_META"
+    printf 'entries/personas/old-dj/old-dj.persona.json\n' > "$UG_REPO/changed.txt"
+    output=$(cd "$UG_REPO" && python3 "$UG_TOOL" --base "$UG_BASE" changed.txt 2>&1)
+    status=$?
+    echo "$output"
+    if [[ $status -eq $want_status ]] && grep -qF "$expect" <<<"$output"; then
+        pass "updated guard: $name"
+    else
+        fail "updated guard: $name (exit=$status, wanted $want_status naming '$expect')"
+    fi
+}
+
+check_updated_guard "an edit with no updated date fails" '{"added": "2026-06-01"}' 1 "set 'updated'"
+check_updated_guard "an edit that sets updated passes" '{"added": "2026-06-01", "updated": "2026-12-02"}' 0 "updated guard: OK"
+check_updated_guard "an updated date before added fails" '{"added": "2026-06-01", "updated": "2026-05-01"}' 1 "goes backwards"
+
+# Base now carries updated; an edit must move it again.
+printf '{"added": "2026-06-01", "updated": "2026-12-02"}\n' > "$UG_META"
+git -C "$UG_REPO" commit -qam second
+UG_BASE=$(git -C "$UG_REPO" rev-parse HEAD)
+check_updated_guard "an edit that keeps the old updated date fails" '{"added": "2026-06-01", "updated": "2026-12-02"}' 1 "is still '2026-12-02'"
+
+printf 'entries/personas/new-dj/new-dj.meta.json\n' > "$UG_REPO/changed.txt"
+mkdir -p "$UG_REPO/entries/personas/new-dj"
+printf '{"added": "2026-12-02"}\n' > "$UG_REPO/entries/personas/new-dj/new-dj.meta.json"
+if (cd "$UG_REPO" && python3 "$UG_TOOL" --base "$UG_BASE" changed.txt) | grep -qF "updated guard: OK"; then
+    pass "updated guard: a brand-new entry needs no updated date"
+else
+    fail "updated guard: a brand-new entry needs no updated date"
+fi
+rm -rf "$UG_REPO"
+echo
+
 echo "=========================================="
 if [[ $FAILURES -eq 0 ]]; then
     echo "SELFTEST PASS"

@@ -62,6 +62,9 @@ at all — see [Font packs](#font-packs-kind-font), [Icon packs](#icon-packs-kin
    This mirrors the same checks CI runs, so a green run here means a green PR — provided your
    local Python and `jsonschema` match the pin from step 1; a version drift there can validate
    differently than CI does.
+   **Changing an entry that's already in the catalog?** Set its meta.json `updated` to today's
+   date (`YYYY-MM-DD`). Stations show an "Updated" badge for a week after it, and CI fails an edit
+   that doesn't move it forward.
 8. **Open a PR** using the pull request template — it walks you through attesting to
    everything below.
 
