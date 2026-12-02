@@ -5,6 +5,7 @@
       "slug": "index-asset-path-escape",
       "kind": "voice-pack",
       "audience": "everyone",
+      "added": "2026-06-01",
       "manifest": {
         "path": "entries/voice-packs/index-asset-path-escape/index-asset-path-escape.voice-pack.json",
         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

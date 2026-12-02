@@ -2,6 +2,7 @@
   "slug": "bad-font-family",
   "kind": "font",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/fonts/bad-font-family/bad-font-family.font.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

@@ -2,6 +2,7 @@
   "slug": "bad-kind-show-no-manifest",
   "kind": "show",
   "audience": "everyone",
+  "added": "2026-06-01",
   "card": {
     "path": "entries/personas/bad-kind-show-no-manifest/bad-kind-show-no-manifest.persona.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

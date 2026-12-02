@@ -2,6 +2,7 @@
   "slug": "bad-kind-avatar-no-assets",
   "kind": "avatar",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/avatars/bad-kind-avatar-no-assets/bad-kind-avatar-no-assets.avatar.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

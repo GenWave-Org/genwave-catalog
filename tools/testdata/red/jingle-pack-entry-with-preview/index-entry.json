@@ -2,6 +2,7 @@
   "slug": "jingle-pack-entry-with-preview",
   "kind": "jingle-pack",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/jingle-packs/jingle-pack-entry-with-preview/jingle-pack-entry-with-preview.jingle-pack.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

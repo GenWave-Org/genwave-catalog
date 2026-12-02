@@ -2,6 +2,7 @@
   "slug": "avatar-asset-bytes-over-max",
   "kind": "avatar",
   "audience": "everyone",
+  "added": "2026-06-01",
   "manifest": {
     "path": "entries/avatars/avatar-asset-bytes-over-max/avatar-asset-bytes-over-max.avatar.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

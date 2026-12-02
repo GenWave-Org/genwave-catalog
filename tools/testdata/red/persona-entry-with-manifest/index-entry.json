@@ -1,6 +1,7 @@
 {
   "slug": "persona-entry-with-manifest",
   "audience": "everyone",
+  "added": "2026-06-01",
   "card": {
     "path": "entries/personas/persona-entry-with-manifest/persona-entry-with-manifest.persona.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

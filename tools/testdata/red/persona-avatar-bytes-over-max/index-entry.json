@@ -1,6 +1,7 @@
 {
   "slug": "persona-avatar-bytes-over-max",
   "audience": "everyone",
+  "added": "2026-06-01",
   "card": {
     "path": "entries/personas/persona-avatar-bytes-over-max/persona-avatar-bytes-over-max.persona.json",
     "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

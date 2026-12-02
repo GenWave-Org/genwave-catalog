@@ -1438,6 +1438,15 @@ def validate_added_date(meta_path: Path, meta: object) -> list[str]:
         datetime.date.fromisoformat(added)
     except ValueError:
         return [f"{rel(REPO_ROOT, meta_path)}: bad-date: 'added' value '{added}' is not a real calendar date"]
+    updated = meta.get("updated")
+    if not isinstance(updated, str):
+        return []  # optional; wrong type is already reported by the schema check
+    try:
+        updated_date = datetime.date.fromisoformat(updated)
+    except ValueError:
+        return [f"{rel(REPO_ROOT, meta_path)}: bad-date: 'updated' value '{updated}' is not a real calendar date"]
+    if updated_date < datetime.date.fromisoformat(added):
+        return [f"{rel(REPO_ROOT, meta_path)}: bad-date: 'updated' value '{updated}' is before 'added' '{added}'"]
     return []
 
 

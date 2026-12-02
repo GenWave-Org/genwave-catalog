@@ -1,0 +1,8 @@
+{
+  "author": "Test Fixture",
+  "description": "Red-variant fixture for tools/run_selftest.sh — rule: `updated` must not be before `added`. Not a real catalog entry.",
+  "samplePatter": ["Line one.", "Line two."],
+  "audience": "everyone",
+  "added": "2026-06-01",
+  "updated": "2026-01-01"
+}
