@@ -173,6 +173,10 @@ For v1, entries must be written in English — `soul`, `lore`, `quirks`, `sample
 `description`, all of it. This isn't a judgment on other languages; it's a scope limit on what
 a small volunteer review team (ie. just me right now) can evaluate for the other seven bar items right now.
 
+### 🌈 Optional DJ colour
+
+A card may set `color` to one of: red, orange, yellow, green, teal, blue, indigo, purple, pink, brown. Leave it out and the station picks one. Do not add it to an existing entry without moving its `updated` date.
+
 ### 🎤 Keep the card tight
 
 A persona's `soul`, a sampled handful of its `quirks`, and its name line don't just sit in the

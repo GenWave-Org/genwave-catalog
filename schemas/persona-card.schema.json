@@ -72,6 +72,11 @@
       "maximum": 1,
       "description": "Station-DJ energy knob, -1..+1. The app itself does NOT bound this at construction (PersonaCard.EnergyDisposition's own remarks) — the -1..+1 range here is a deliberate catalog quality bound, not app-format law."
     },
+    "color": {
+      "type": "string",
+      "enum": ["red", "orange", "yellow", "green", "teal", "blue", "indigo", "purple", "pink", "brown"],
+      "description": "Optional DJ colour, a palette token name (app GenWave.Core DjColors). Unset means the station picks one. The ten tokens are a deliberate catalog quality bound; tools/run_selftest.sh pins this list against the index schema and the app's DjColors list."
+    },
     "lore": {
       "type": "array",
       "items": { "type": "string" },

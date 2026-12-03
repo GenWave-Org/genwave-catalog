@@ -3108,6 +3108,67 @@ fi
 rm -rf "$UG_REPO"
 echo
 
+echo "== persona colour (gh-261): optional card color field, one ten-token palette shared by both schemas and the app's DjColors =="
+
+echo "-- red persona-bad-color: a card colour outside the palette fails validate.py --"
+check_red_variant persona-bad-color "is not one of"
+
+echo "-- green valid-persona-with-color: validate.py accepts a card with a palette colour, and build_index.py projects it (and omits it for a card without one) --"
+TMP_COLOR_TREE="$(mktemp -d)"
+mkdir -p "$TMP_COLOR_TREE/entries/personas/valid-persona-with-color" "$TMP_COLOR_TREE/entries/personas/valid-dj"
+cp tools/testdata/green/valid-persona-with-color/* "$TMP_COLOR_TREE/entries/personas/valid-persona-with-color/"
+cp "$GREEN_FIXTURE/valid-dj.persona.json" "$GREEN_FIXTURE/valid-dj.meta.json" "$TMP_COLOR_TREE/entries/personas/valid-dj/"
+output=$(python3 tools/validate.py --root "$TMP_COLOR_TREE" 2>&1)
+status=$?
+echo "$output"
+if [[ $status -eq 0 ]]; then
+    pass "green valid-persona-with-color validate.py exits 0"
+else
+    fail "green valid-persona-with-color validate.py exited $status, expected 0"
+fi
+tmp_color_index="$(mktemp)"
+if python3 tools/build_index.py --root "$TMP_COLOR_TREE" --out "$tmp_color_index" && python3 - "$tmp_color_index" <<'PY'
+import json
+import sys
+
+by_slug = {e["slug"]: e for e in json.load(open(sys.argv[1]))["entries"]}
+assert by_slug["valid-persona-with-color"].get("color") == "teal", by_slug["valid-persona-with-color"]
+assert "color" not in by_slug["valid-dj"], by_slug["valid-dj"]
+PY
+then
+    pass "build_index.py projects a card's color and omits it when the card has none"
+else
+    fail "build_index.py colour projection assertions failed"
+fi
+rm -rf "$TMP_COLOR_TREE" "$tmp_color_index"
+
+check_kind_entry_green valid-persona-with-color-index-entry "tools/testdata/green/valid-persona-with-color-index-entry"
+check_kind_entry_red persona-entry-bad-color "is not one of"
+
+echo "-- text pin: the ten tokens, in order, in both schemas and CONTRIBUTING.md (the app's GenWave.Core DjColors list must match; update both repos together) --"
+if python3 - <<'PY'
+import json
+import sys
+
+TOKENS = ["red", "orange", "yellow", "green", "teal", "blue", "indigo", "purple", "pink", "brown"]
+card = json.load(open("schemas/persona-card.schema.json"))["properties"]["color"]["enum"]
+index = json.load(open("schemas/index.schema.json"))["definitions"]["entry"]["properties"]["color"]["enum"]
+bad = [name for name, got in (("persona-card", card), ("index", index)) if got != TOKENS]
+if bad:
+    print(f"colour palette drift in: {bad}")
+    sys.exit(1)
+doc = open("CONTRIBUTING.md", encoding="utf-8").read()
+if ", ".join(TOKENS) not in doc:
+    print("CONTRIBUTING.md does not name the ten colour tokens in order")
+    sys.exit(1)
+PY
+then
+    pass "persona colour palette is the same ten tokens in both schemas and CONTRIBUTING.md"
+else
+    fail "persona colour palette drifted between schemas, CONTRIBUTING.md and the pin"
+fi
+echo
+
 echo "=========================================="
 if [[ $FAILURES -eq 0 ]]; then
     echo "SELFTEST PASS"
