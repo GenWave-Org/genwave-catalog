@@ -64,7 +64,9 @@ at all — see [Font packs](#font-packs-kind-font), [Icon packs](#icon-packs-kin
    differently than CI does.
    **Changing an entry that's already in the catalog?** Set its meta.json `updated` to today's
    date (`YYYY-MM-DD`). Stations show an "Updated" badge for a week after it, and CI fails an edit
-   that doesn't move it forward.
+   that doesn't move it forward. A second change on the same day can keep the date. A typo-sized
+   fix that shouldn't show the badge: leave the date alone and ask a maintainer for the
+   `catalog:small-fix` label.
 8. **Open a PR** using the pull request template — it walks you through attesting to
    everything below.
 
