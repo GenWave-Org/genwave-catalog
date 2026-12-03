@@ -3072,6 +3072,31 @@ git -C "$UG_REPO" commit -qam second
 UG_BASE=$(git -C "$UG_REPO" rev-parse HEAD)
 check_updated_guard "an edit that keeps the old updated date fails" '{"added": "2026-06-01", "updated": "2026-12-02"}' 1 "is still '2026-12-02'"
 
+# Same-day second edit: keeping the date passes when CI says it is that day
+# (or the day after, for an author behind UTC), and fails once it's older.
+check_updated_guard_on() {
+    local name="$1" today="$2" want_status="$3" expect="$4" output status
+    printf '{"added": "2026-06-01", "updated": "2026-12-02"}\n' > "$UG_META"
+    printf 'entries/personas/old-dj/old-dj.persona.json\n' > "$UG_REPO/changed.txt"
+    output=$(cd "$UG_REPO" && python3 "$UG_TOOL" --base "$UG_BASE" --today "$today" changed.txt 2>&1)
+    status=$?
+    echo "$output"
+    if [[ $status -eq $want_status ]] && grep -qF "$expect" <<<"$output"; then
+        pass "updated guard: $name"
+    else
+        fail "updated guard: $name (exit=$status, wanted $want_status naming '$expect')"
+    fi
+}
+check_updated_guard_on "a second edit the same day may keep the date" 2026-12-02 0 "updated guard: OK"
+check_updated_guard_on "a second edit the next UTC day may keep the date" 2026-12-03 0 "updated guard: OK"
+check_updated_guard_on "keeping a date two days old fails" 2026-12-04 1 "is still '2026-12-02'"
+
+if grep -qF "catalog:small-fix" "$REPO_ROOT/.github/workflows/ci.yml" && grep -qF -- '--today' "$REPO_ROOT/.github/workflows/ci.yml"; then
+    pass "updated guard: ci.yml honours catalog:small-fix and passes --today"
+else
+    fail "updated guard: ci.yml lost the catalog:small-fix skip or the --today argument"
+fi
+
 printf 'entries/personas/new-dj/new-dj.meta.json\n' > "$UG_REPO/changed.txt"
 mkdir -p "$UG_REPO/entries/personas/new-dj"
 printf '{"added": "2026-12-02"}\n' > "$UG_REPO/entries/personas/new-dj/new-dj.meta.json"

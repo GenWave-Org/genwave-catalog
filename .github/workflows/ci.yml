@@ -75,14 +75,16 @@ jobs:
         # app gh-#539: the station badges an entry "Updated" for a week after
         # its meta.json `updated` date. A PR that edits an entry already on
         # the base branch must move that date forward. Catalog-wide PRs skip
-        # it, same as the scope guard above.
-        if: ${{ !contains(github.event.pull_request.labels.*.name, 'scope:catalog-wide') }}
+        # it, same as the scope guard above. A typo-sized fix that shouldn't
+        # badge the entry skips it with the `catalog:small-fix` label; a second
+        # edit the same day may keep the date (--today).
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'scope:catalog-wide') && !contains(github.event.pull_request.labels.*.name, 'catalog:small-fix') }}
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
           set -euo pipefail
           base="$(git merge-base "origin/${BASE_REF}" HEAD)"
-          python3 tools/updated_guard.py --base "$base" /tmp/changed-paths.txt
+          python3 tools/updated_guard.py --base "$base" --today "$(date -u +%F)" /tmp/changed-paths.txt
 
   selftest:
     name: Run tools/run_selftest.sh
