@@ -1,0 +1,14 @@
+{
+  "slug": "persona-entry-bad-color",
+  "audience": "everyone",
+  "added": "2026-06-01",
+  "color": "chartreuse",
+  "card": {
+    "path": "entries/personas/persona-entry-bad-color/persona-entry-bad-color.persona.json",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "meta": {
+    "path": "entries/personas/persona-entry-bad-color/persona-entry-bad-color.meta.json",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}

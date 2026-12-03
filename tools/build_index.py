@@ -286,6 +286,11 @@ def discover_entries(root: Path) -> tuple[list[dict], list[str]]:
             # for the persona kind found it on disk; absent means no key at
             # all, the ordinary pre-F128 shape, same "only stamp what's
             # really there" posture `bestFor`/`preview` already follow below.
+            # Optional DJ colour token, copied off the card like `family` is
+            # off a font manifest; omitted when the card has none.
+            card_data = json.loads(manifest_path.read_text(encoding="utf-8"))
+            if isinstance(card_data, dict) and "color" in card_data:
+                record["color"] = card_data["color"]
             sidecar_path = entry_dir / f"{slug}.avatar.png"
             if sidecar_path.is_file():
                 record["assets"] = [asset_ref(root, sidecar_path)]

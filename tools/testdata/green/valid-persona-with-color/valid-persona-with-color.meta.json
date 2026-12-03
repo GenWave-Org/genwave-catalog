@@ -1,0 +1,10 @@
+{
+  "author": "Test Fixture",
+  "description": "Green-variant fixture: a card carrying a valid colour token (gh-261). Not a real catalog entry.",
+  "samplePatter": [
+    "Line one.",
+    "Line two."
+  ],
+  "audience": "everyone",
+  "added": "2026-07-26"
+}

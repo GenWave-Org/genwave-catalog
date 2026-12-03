@@ -1,0 +1,14 @@
+{
+  "slug": "valid-persona-with-color-index-entry",
+  "audience": "everyone",
+  "added": "2026-06-01",
+  "color": "teal",
+  "card": {
+    "path": "entries/personas/valid-persona-with-color-index-entry/valid-persona-with-color-index-entry.persona.json",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "meta": {
+    "path": "entries/personas/valid-persona-with-color-index-entry/valid-persona-with-color-index-entry.meta.json",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "Colour Test DJ",
+  "tagline": "Fixture.",
+  "soul": "A short fixture soul.",
+  "quirks": [
+    "Says hello"
+  ],
+  "voice": {
+    "engine": "kokoro",
+    "voiceId": "af_heart",
+    "pace": 1.0,
+    "language": "en"
+  },
+  "energyDisposition": 0,
+  "color": "teal",
+  "corrections": [],
+  "lore": []
+}
