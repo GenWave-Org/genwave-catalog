@@ -790,14 +790,14 @@
       ],
       "card": {
         "path": "entries/personas/professor-b/professor-b.persona.json",
-        "sha256": "e7833cdb52e817cba361b6c950d8b0d0fc073254491f7d1e4aac8e8cfd9cb6a7"
+        "sha256": "882917025e8180ee64f7ba405f78e0be61f76b2f1eaccd8ee8f1bb7dfe46a0cd"
       },
       "meta": {
         "path": "entries/personas/professor-b/professor-b.meta.json",
-        "sha256": "ddf4c755bb0dec11188426c73b636db9cbdf5e7008ab9f7d9d749905cd4fbccc"
+        "sha256": "786a9873e07ff3ac7c23787bfbd1728e4b8b447224f732e4d5bdfc0b3347ff4b"
       },
       "slug": "professor-b",
-      "updated": "2026-12-07"
+      "updated": "2026-12-13"
     },
     {
       "added": "2026-08-11",
