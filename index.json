@@ -321,13 +321,14 @@
       ],
       "card": {
         "path": "entries/personas/big-tony-marconi/big-tony-marconi.persona.json",
-        "sha256": "1190c44409c062d8f20fae70034488fc0ab6b4d78ad2793fcbd51c44b3b6f953"
+        "sha256": "b9a2853732d8e65560440112654c9e6ef56de40e18e1b2ae107e370aa75f37fd"
       },
       "meta": {
         "path": "entries/personas/big-tony-marconi/big-tony-marconi.meta.json",
-        "sha256": "0a44abf8fd4c744ff535a921e3e12b28ab3dba2277fd686096e987bb66240984"
+        "sha256": "f9bcb8b051e39765eaf4cab3bcfe48a748d275546a9cff08c37cc67de20f3e2c"
       },
-      "slug": "big-tony-marconi"
+      "slug": "big-tony-marconi",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-09-05",
@@ -365,13 +366,14 @@
       ],
       "card": {
         "path": "entries/personas/captain-flip/captain-flip.persona.json",
-        "sha256": "6a107fe8ccdacbdd9704b098aad90e28ba5fa0d4678afb12b8a52cad854794fd"
+        "sha256": "b81671ef9289baf9fc295da68135f19ce154ef3d565a5a98fe590eeeeb91ad8a"
       },
       "meta": {
         "path": "entries/personas/captain-flip/captain-flip.meta.json",
-        "sha256": "a4b9f32d7b22d36bbc223eb146921525e239c34dad0252205e2cebd33a7967cc"
+        "sha256": "d42995eab206641b23135faacba3c1c7ad416b4bd2684359d93779de8112151e"
       },
-      "slug": "captain-flip"
+      "slug": "captain-flip",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-11",
@@ -428,13 +430,14 @@
       ],
       "card": {
         "path": "entries/personas/dusty-groves/dusty-groves.persona.json",
-        "sha256": "214b035c14e04aa2a5571cd1f65aaff9c07c6f2ceb2f213a50d39f4c42a14893"
+        "sha256": "28fe8783a072c0354b90ec031b33ef92abe1fa16012db94bdd1253dff2f819ac"
       },
       "meta": {
         "path": "entries/personas/dusty-groves/dusty-groves.meta.json",
-        "sha256": "3961197ed1886f92a94b67e7c8c9a9ff9481ad62ee0c351b6b69ba4f697e0b05"
+        "sha256": "77231a1160a6b14944b7405727ac84acd809b788f3bab7d739c257650a00d613"
       },
-      "slug": "dusty-groves"
+      "slug": "dusty-groves",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-07-26",
@@ -453,13 +456,14 @@
       ],
       "card": {
         "path": "entries/personas/echo-ellis/echo-ellis.persona.json",
-        "sha256": "345d9c4ed15c481891ee334edd35020f36aa272f6c79b192c60f4f7158570135"
+        "sha256": "37380221ff07abedbf6530b533ac37f0915b5643d4267c7ab13e3c1a33530155"
       },
       "meta": {
         "path": "entries/personas/echo-ellis/echo-ellis.meta.json",
-        "sha256": "c1cd7a83d27d75f18612550bb6096a65956f926276d12356c8e1a9c03f85bc46"
+        "sha256": "987eb6fe386b75cad8a5e47d58549b7b2a328c19db098cde72adb1205614a021"
       },
-      "slug": "echo-ellis"
+      "slug": "echo-ellis",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-07-26",
@@ -478,13 +482,14 @@
       ],
       "card": {
         "path": "entries/personas/granny-static/granny-static.persona.json",
-        "sha256": "6f673d4d473abd159d50cdb50f3c572b80d3ae8715167c19987e2b5a1e5d17a5"
+        "sha256": "e363b966907e4d931dec8713b3aebebf61daa3b667476fce430319c671ebb293"
       },
       "meta": {
         "path": "entries/personas/granny-static/granny-static.meta.json",
-        "sha256": "2d0eb38344ab53bcb54a50ddd5966696c98a2e3c856986a92bf681ec245bcf30"
+        "sha256": "30d24daa20852b83d720dffd554004b2760b380fbf8ae35909b160ecb5ad467d"
       },
-      "slug": "granny-static"
+      "slug": "granny-static",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-05",
@@ -662,13 +667,14 @@
       ],
       "card": {
         "path": "entries/personas/luna-vex/luna-vex.persona.json",
-        "sha256": "b69d4301921173e28275a58e6d3c24e106e96428f93e00f96f998676454be0f7"
+        "sha256": "545c933306325c74145300ef09bff31cd73022786f181eb90631f9558699d6c2"
       },
       "meta": {
         "path": "entries/personas/luna-vex/luna-vex.meta.json",
-        "sha256": "35846e0ba9f7a3713adc8fb5bc66af8fb7bcba6ecf9d27f58ff99b026e79e649"
+        "sha256": "675f08ca95afc6fbb6246b0e9e5823a6ae06423e8e39549cd585cad9f16deec9"
       },
-      "slug": "luna-vex"
+      "slug": "luna-vex",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-07-26",
@@ -687,13 +693,14 @@
       ],
       "card": {
         "path": "entries/personas/maxxie-volt/maxxie-volt.persona.json",
-        "sha256": "66ee8d3173f66a00040d478de532f0175ef0524ddcb120640b623031d0cba141"
+        "sha256": "200353ed70fdba84fdefd7c261ad1de382a5896c7536425b91589168067f10bd"
       },
       "meta": {
         "path": "entries/personas/maxxie-volt/maxxie-volt.meta.json",
-        "sha256": "73e9bcd3691de110d52a013d092727e3bb86ca5a36255252a716fb0612fe950e"
+        "sha256": "b66d80f32672a56793b0aa290621fbedc578fed2f841bbc61706ed35776e411b"
       },
-      "slug": "maxxie-volt"
+      "slug": "maxxie-volt",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-07-26",
@@ -712,13 +719,14 @@
       ],
       "card": {
         "path": "entries/personas/midnight-mabel/midnight-mabel.persona.json",
-        "sha256": "9054f87ed678d66905948612f914d24722f08156e9a132882da0807fc8a65da1"
+        "sha256": "ceca18246c0a5a11e876a04144370439190a00a9e36069a93fcc0851fbc7cad3"
       },
       "meta": {
         "path": "entries/personas/midnight-mabel/midnight-mabel.meta.json",
-        "sha256": "7269e5099e86339173ac2b877ef8e8202b4c0d0468983ff6f88c385351258dc6"
+        "sha256": "fa13ed656c2da912e2f8088ba6f0d524998023709e0535d4efca358fae94044f"
       },
-      "slug": "midnight-mabel"
+      "slug": "midnight-mabel",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-11",
@@ -790,14 +798,14 @@
       ],
       "card": {
         "path": "entries/personas/professor-b/professor-b.persona.json",
-        "sha256": "048dc33c8f552b64749746a2cffc6fd374b9abeec8dfd46d4bc2558ccb4aadb6"
+        "sha256": "690103bb66686eaee11ec77168fb952c46b221f7098cc1a773bf16ef55b448b4"
       },
       "meta": {
         "path": "entries/personas/professor-b/professor-b.meta.json",
-        "sha256": "5b9dcc9671e285b896b9f8952e79c9239591bc9a7026bdb9f2b10a77713e9fdc"
+        "sha256": "4dbf37aa1486a2055936746e70b50a1614275bfff48d0a7702f1ac9382da95f2"
       },
       "slug": "professor-b",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-11",
@@ -854,13 +862,14 @@
       ],
       "card": {
         "path": "entries/personas/rusty-strings/rusty-strings.persona.json",
-        "sha256": "1de941166e37695e41feadf46d03c830a2829b605db989cdf55e3bfc47429650"
+        "sha256": "e46596d4d0be4672175be6dac25a1f7ec9fc0a19658cf25e181a7b69e1200389"
       },
       "meta": {
         "path": "entries/personas/rusty-strings/rusty-strings.meta.json",
-        "sha256": "9b1524d500e729f69b68ad4938382a89399881f20e14822db48e8d7bfed3c99d"
+        "sha256": "52234aa3c102d14be8525c86db09c72bd447972c23cbf94a64f8e5d43275ae20"
       },
-      "slug": "rusty-strings"
+      "slug": "rusty-strings",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-11",
@@ -1003,13 +1012,14 @@
       ],
       "card": {
         "path": "entries/personas/sunrise-sal/sunrise-sal.persona.json",
-        "sha256": "87d9d75b33c699e2a1fa815c368f0669bd24298104cf81766a8d92414acbb64c"
+        "sha256": "922653b6737a01da5c2cf13b5ff25e94dec5a744195b938e5549173555a6ef8f"
       },
       "meta": {
         "path": "entries/personas/sunrise-sal/sunrise-sal.meta.json",
-        "sha256": "51eecdd6930b9e2e14b8c68009f6324d219b11ddc64c0ceb673b085813609f43"
+        "sha256": "936a3c77b855d9c702f80bf6d6b610cb3c742571269bc60a49b0215d4ac731d7"
       },
-      "slug": "sunrise-sal"
+      "slug": "sunrise-sal",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-16",
@@ -1047,13 +1057,14 @@
       ],
       "card": {
         "path": "entries/personas/the-archivist/the-archivist.persona.json",
-        "sha256": "d0c783ef6f9c89d8a965d741bee29c3907630c5423fb4c39a1cabdc7290a9de3"
+        "sha256": "4a1e3d52206c4983505b126743616e7692086b11f010166a8c7585f72ebfbf3e"
       },
       "meta": {
         "path": "entries/personas/the-archivist/the-archivist.meta.json",
-        "sha256": "997bcf8b4dffbff256c1373907db628925fe445fdbc01ab861163906ea90d6b1"
+        "sha256": "6c439ecfa3d6b6cf1dae8c3fdbe0ccfe8ccdbe3f9e129b62fb50e1a544697b61"
       },
-      "slug": "the-archivist"
+      "slug": "the-archivist",
+      "updated": "2026-12-18"
     },
     {
       "added": "2026-08-11",
